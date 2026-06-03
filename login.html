@@ -1,65 +1,66 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>College Login Page</title>
+    <title>KPRCAS Login</title>
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #f0f2f5;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
+            background-color: #f2f2f2;
+            text-align: center;
         }
 
         .login-box {
+            width: 350px;
+            margin: 50px auto;
+            padding: 20px;
             background: white;
-            padding: 30px;
             border-radius: 10px;
-            text-align: center;
-            width: 300px;
             box-shadow: 0 0 10px gray;
         }
 
-        .logo {
-            width: 100px;
-            height: 100px;
-            margin-bottom: 15px;
+        img {
+            width: 150px;
+        }
+
+        h2 {
+            color: #003399;
         }
 
         input {
             width: 90%;
             padding: 10px;
-            margin: 8px 0;
+            margin: 10px 0;
         }
 
         button {
             width: 95%;
             padding: 10px;
-            background-color: blue;
+            background: #003399;
             color: white;
             border: none;
             cursor: pointer;
         }
 
         button:hover {
-            background-color: darkblue;
+            background: #0055cc;
         }
     </style>
 </head>
 <body>
 
-    <div class="login-box">
-        <img src="college-logo.png" alt="College Logo" class="logo">
+<div class="login-box">
+    <img src="kprcas_logo.jpg" alt="KPRCAS Logo">
 
-        <h2>College Login</h2>
+    <h2>KPR College of Arts Science and Research</h2>
 
-        <form>
-            <input type="text" placeholder="Username" required><br>
-            <input type="password" placeholder="Password" required><br>
-            <button type="submit">Login</button>
-        </form>
-    </div>
+    <form>
+        <input type="text" placeholder="Register Number" required><br>
+
+        <input type="password" placeholder="Password" required><br>
+
+        <button type="submit">Login</button>
+    </form>
+</div>
 
 </body>
 </html>
